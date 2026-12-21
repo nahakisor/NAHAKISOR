@@ -11,7 +11,7 @@ applications, and event-driven architectures.
 - 🚀 Exploring AI-powered applications and SaaS
 - 📍 Bengaluru, India
 
-###Tech Stack
+### Tech Stack
 
 Java • Python • Spring Boot • Kafka • GraphQL • Redis • SQL • Git
 
