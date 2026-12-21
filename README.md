@@ -17,5 +17,5 @@ Java • Python • Spring Boot • Kafka • GraphQL • Redis • SQL • Git
 
 ### Connect
 
-- LinkedIn: [Naha Kishor](https://www.linkedin.com/in/nahakisor/)
+- LinkedIn: [Nahakisor Naagu](https://www.linkedin.com/in/nahakisor/)
 - GitHub: [NAHAKISOR](https://github.com/nahakisor)
