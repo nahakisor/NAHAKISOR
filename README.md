@@ -1,9 +1,21 @@
-- 👋 Hi, I’m @NAHAKISOR
-- 👀 I’m interested in creating machine learning pipelines and in learning alogrithms.
-- 🌱 I’m currently learning neural networks.
-- 📫 How to reach me nahakisor@gmail.com
+# Hi, I'm Nahakisor Naagu 👋
 
-<!---
-NAHAKISOR/NAHAKISOR is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Software Engineer III | Backend Engineering | Distributed Systems
+
+I build scalable backend systems, data-intensive
+applications, and event-driven architectures.
+
+- 💼 Software Engineer III at Walmart
+- ⚙️ Interested in distributed systems, backend architecture, and data engineering
+- 💻 Working with Java, Python, Kafka, GraphQL, Redis
+- 🚀 Exploring AI-powered applications and SaaS
+- 📍 Bengaluru, India
+
+### Tech Stack
+
+Java • Python • Spring Boot • Kafka • GraphQL • Redis • SQL • Git
+
+### Connect
+
+- LinkedIn: [Naha Kishor](https://www.linkedin.com/in/nahakisor/)
+- GitHub: [NAHAKISOR](https://github.com/nahakisor)
